@@ -37,8 +37,6 @@ libname Lend "&home_folder./data";
 libname LendFMT "&home_folder./formats";
 options FMTSEARCH=(LendFMT);
 
-%include "&home_folder./work/GitWithSAS/LendingClubCommonMacros.sas";
-
 *************************************************;
 **                                             **;
 **   STEP 1: LOAD THE INPUT DATA               **;
