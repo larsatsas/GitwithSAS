@@ -49,6 +49,7 @@ options FMTSEARCH=(LendFMT);
 %let inputData  = LCLoanData;          * input table                           *;
 %let inputFile  = "&home_folder./data/LENDINGCLUBLOANDATA.csv";
 
+
 ********************************************************************************;
 ** Pull the .csv file into a SAS data set                                     **;
 ********************************************************************************;
