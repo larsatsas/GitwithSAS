@@ -1,15 +1,36 @@
+****************************************************************************************;
+**                                                                                    **;
+**         WORKBENCH WORKSHOP: Building AI Using SAS and Python                       **;
+**                                                                                    **;
+****************************************************************************************;
+**                                                                                    **;
+**  Lending Club is a peer-to-peer Lending company based in the US. They connect      **;
+**  people looking to invest money with people who want to borrow money. When         **;
+**  investors invest their money through Lending Club, this money is passed on        **;
+**  to borrowers, and when borrowers pay back their loans, the capital plus the       **;
+**  interest passes back to the investors. It is a win for everyone because the       **;
+**  borrowers usually get lower loan rates and the investors receive higher returns.  **;
+**                                                                                    **;
+**  Our goal today is to develop a model that predicts whether the borrower will      **;
+**  pay back the loan. We have historical data that contains one row per borrower.    **;
+**  Our target variable is DEFAULT (0/1). Default represents whether the borrower     **;
+**  defaulted(1) on the loan or paid(0) it back in full.                              **;
+**                                                                                    **;
+**  This part contains the following module:                          **;
+*************************************************;
+**                                             **;
+**   STEP 2: EXPLORE THE DATA                  **;
+**                                             **;
+*************************************************;
+
 /* Set up the home folder based on the environment */
 %let home_folder = %sysget(HOME);
 libname Lend "&home_folder./data";
 libname LendFMT "&home_folder./formats";
 options FMTSEARCH=(LendFMT);
 
-
-*************************************************;
-**                                             **;
-**   STEP 2: EXPLORE THE DATA                  **;
-**                                             **;
-*************************************************;
+%let WBDataLib  = Lend;                * libref for workbench data             *;
+%let inputData  = LCLoanData;          * input table                           *;
 
 ************************************************************************;
 ** Review the proc CONTENTS, proc MEAN, and print 10 observations     **;
