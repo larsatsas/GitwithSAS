@@ -20,14 +20,12 @@
 **      STEP 1: LOAD the input file                                                   **;
 **                                                                                    **;
 ****************************************************************************************;
-
-*****************************************************;
-**  system options                                 **;
-*****************************************************;
-* options source source2 mprint mlogic symbolgen;
-* options nosource nosource2 nomprint nomlogic nosymbolgen;
+*************************************************;
+**                                             **;
+**   STEP 1: LOAD THE INPUT DATA               **;
+**                                             **;
+*************************************************;
 ods graphics on;
-
 *****************************************************;
 **  assign librefs and identify the format library **;
 *****************************************************;
@@ -37,18 +35,12 @@ libname Lend "&home_folder./data";
 libname LendFMT "&home_folder./formats";
 options FMTSEARCH=(LendFMT);
 
-*************************************************;
-**                                             **;
-**   STEP 1: LOAD THE INPUT DATA               **;
-**                                             **;
-*************************************************;
 ********************************************************************************;
 ** Assign Macro Variables for the libref, input csv file, and SAS data set    **;
 ********************************************************************************;
 %let WBDataLib  = Lend;                * libref for workbench data             *;
 %let inputData  = LCLoanData;          * input table                           *;
 %let inputFile  = "&home_folder./data/LENDINGCLUBLOANDATA.csv";
-
 
 ********************************************************************************;
 ** Pull the .csv file into a SAS data set                                     **;
