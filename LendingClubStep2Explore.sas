@@ -22,19 +22,17 @@
 **   STEP 2: EXPLORE THE DATA                  **;
 **                                             **;
 *************************************************;
-
 /* Set up the home folder based on the environment */
 %let home_folder = %sysget(HOME);
 libname Lend "&home_folder./data";
 libname LendFMT "&home_folder./formats";
 options FMTSEARCH=(LendFMT);
 
-%let WBDataLib  = Lend;                * libref for workbench data             *;
-%let inputData  = LCLoanData;          * input table                           *;
-
-************************************************************************;
-** Review the proc CONTENTS, proc MEAN, and print 10 observations     **;
-************************************************************************;
+%let WBDataLib  = Lend;        * libref for data             *;
+%let inputData  = LCLoanData;  * input table                 *;
+**************************************************;
+** Review the proc CONTENTS                     **;
+**************************************************;
 ods proctitle;
 proc contents data = &WBDataLib..&inputData.;
   ods exclude enginehost;
