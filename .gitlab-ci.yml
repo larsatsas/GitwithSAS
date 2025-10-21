@@ -34,5 +34,6 @@ Delivering:      # This job runs in the deploy stage.
     - echo "Deploying application..."
     - cp import/LENDINGCLUBLOANDATA.csv /home/sasdemo/PRODUCTION/DATA
     - cp LendingClubStep1Load.sas /home/sasdemo/PRODUCTION/CODE
+    - cp LendingClubStep2Explore.sas /home/sasdemo/PRODUCTION/CODE
 #    - scp -i ~/.ssh/id_sasdemo import/LENDINGCLUBLOANDATA.csv sasdemo@10.101.16.42:./PRODUCTION/DATA
 #    - scp -i ~/.ssh/id_sasdemo LendingClubStep1Load.sas sasdemo@10.101.16.42:./PRODUCTION/CODE
