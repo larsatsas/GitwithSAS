@@ -24,4 +24,5 @@ deliver-job:      # This job runs in the deploy stage.
   environment: production
   script:
     - echo "Deploying application..."
-    - scp -i ~/.ssh/id_sasdemo run-docker.sh sasdemo@10.101.16.42:./PRODUCTION
+    - scp -i ~/.ssh/id_sasdemo import/LENDINGCLUBLOANDATA.csv sasdemo@10.101.16.42:./PRODUCTION/DATA
+    - scp -i ~/.ssh/id_sasdemo LendingClubStep1Load.sas sasdemo@10.101.16.42:./PRODUCTION/CODE
