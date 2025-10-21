@@ -16,6 +16,7 @@
 **  Our target variable is DEFAULT (0/1). Default represents whether the borrower     **;
 **  defaulted(1) on the loan or paid(0) it back in full.                              **;
 **                                                                                    **;
+**  As an exercise we have broken this into steps so that we can schedule it          **;                                                                                  **;
 **  We will step though a standard model development process:                         **;
 **      STEP 1: LOAD the input file                                                   **;
 **                                                                                    **;
