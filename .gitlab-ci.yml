@@ -20,14 +20,14 @@ stages:          # List of stages for jobs, and their order of execution
   - test
   - deliver
 
-test-job:      # This job runs in the deploy stage.
+Testing:      # This job runs in the deploy stage.
   stage: test  # It only runs when *both* jobs in the test stage complete successfully.
   environment: test
   script:
     - echo "Testing application..."
     - echo "Placeholder for our real tests - which are important before we deliver and deploy!"
 
-deliver-job:      # This job runs in the deploy stage.
+Delivering:      # This job runs in the deploy stage.
   stage: deliver  # It only runs when *both* jobs in the test stage complete successfully.
   environment: production
   script:
