@@ -20,12 +20,20 @@ stages:          # List of stages for jobs, and their order of execution
   - test
   - deliver
 
-Testing:      # This job runs in the deploy stage.
-  stage: test  # It only runs when *both* jobs in the test stage complete successfully.
+workflow:
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+Testing:      # This job runs in the test stage.
+  stage: test 
   environment: test
   script:
     - echo "Testing application..."
     - echo "Placeholder for our real tests - which are important before we deliver and deploy!"
+    - cp import/LENDINGCLUBLOANDATA.csv /home/sasdemo/TEST/DATA
+    - cp LendingClubStep1Load.sas /home/sasdemo/TEST/CODE
+    - cp LendingClubStep2Explore.sas /home/sasdemo/TEST/CODE
+#   
 
 Delivering:      # This job runs in the deploy stage.
   stage: deliver  # It only runs when *both* jobs in the test stage complete successfully.
