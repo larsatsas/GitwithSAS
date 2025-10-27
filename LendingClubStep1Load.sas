@@ -31,10 +31,10 @@ ods graphics on;
 *****************************************************;
 **  assign librefs and identify the format library **;
 *****************************************************;
-/* Set up the home folder based on the environment */
-%let home_folder = %sysget(HOME);
-libname Lend "&home_folder./data";
-libname LendFMT "&home_folder./formats";
+libname Lend '/home/sasdemo/data';
+run;
+libname LendFMT '/home/sasdemo/formats';
+run;
 options FMTSEARCH=(LendFMT);
 
 ********************************************************************************;
@@ -42,7 +42,7 @@ options FMTSEARCH=(LendFMT);
 ********************************************************************************;
 %let WBDataLib  = Lend;                * libref for workbench data             *;
 %let inputData  = LCLoanData;          * input table                           *;
-%let inputFile  = "&home_folder./data/LENDINGCLUBLOANDATA.csv";
+%let inputFile  = "/home/sasdemo/data/LENDINGCLUBLOANDATA.csv";
 
 ********************************************************************************;
 ** Pull the .csv file into a SAS data set                                     **;
