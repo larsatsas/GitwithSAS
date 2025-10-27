@@ -22,11 +22,12 @@
 **   STEP 2: EXPLORE THE DATA                  **;
 **                                             **;
 *************************************************;
-* This is dependent on data being loaded into the folders below
-/* Set up the home folder based on the environment */
-%let home_folder = %sysget(HOME);
-libname Lend "&home_folder./data";
-libname LendFMT "&home_folder./formats";
+* This is dependent on data being loaded into the folders below ;
+
+libname Lend '/home/sasdemo/data';
+run;
+libname LendFMT '/home/sasdemo/formats';
+run;
 options FMTSEARCH=(LendFMT);
 
 %let WBDataLib  = Lend;        * libref for data             *;
