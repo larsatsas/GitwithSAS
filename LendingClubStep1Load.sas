@@ -19,7 +19,7 @@
 **  As an exercise we have broken this into steps so that we can schedule it          **;                                                                                  **;
 **  We will step though a standard model development process:                         **;
 **      STEP 1: LOAD the input file                                                   **;
-**                                                                                    **;
+**      STEP 2: Explore the data - see the other code                                                                              **;
 **                                                                                    **;
 ****************************************************************************************;
 *************************************************;
