@@ -23,6 +23,7 @@
 **                                             **;
 *************************************************;
 * This is dependent on data being loaded into the folders below ;
+* tested now on my end as well ;
 
 %let home_folder = %sysget(HOME);
 libname Lend "&home_folder./data";
