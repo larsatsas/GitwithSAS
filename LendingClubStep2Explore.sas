@@ -24,10 +24,9 @@
 *************************************************;
 * This is dependent on data being loaded into the folders below ;
 
-libname Lend '/home/sasdemo/data';
-run;
-libname LendFMT '/home/sasdemo/formats';
-run;
+%let home_folder = %sysget(HOME);
+libname Lend "&home_folder./data";
+libname LendFMT "&home_folder./formats";
 options FMTSEARCH=(LendFMT);
 
 %let WBDataLib  = Lend;        * libref for data             *;
