@@ -31,7 +31,7 @@ ods graphics on;
 *****************************************************;
 **  assign librefs and identify the format library **;
 *****************************************************;
-%let home_folder = %sysget(HOME);
+* %let home_folder = %sysget(HOME);
 libname Lend "&home_folder./data";
 libname LendFMT "&home_folder./formats";
 options FMTSEARCH=(LendFMT);
